@@ -11,7 +11,7 @@ provide enough contrast for readable text. Choose a text and background
 color to see a live preview, the contrast ratio, and separate WCAG AA
 results for normal and large text.
 
-![Contrast checker showing gray text on white at 4.48:1, failing for normal text and passing for large text](![Contrast checker showing a 4.48:1 ratio, failing WCAG AA for normal text and passing for large text](./website%20screenshot.png)./screenshot.png)
+![Contrast checker showing gray text on white at 4.48:1, failing for normal text and passing for large text](![Contrast checker showing gray text on white at 4.48:1, failing WCAG AA for normal text and passing for large text](./website%20screenshot.png))
 
 ## How it works
 
