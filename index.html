@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Check text and background colors against WCAG AA contrast thresholds.">
+  <title>Website Contrast Checker</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Website Contrast Checker</h1>
+      <p>Choose a text color and a background color to check their contrast.</p>
+    </header>
+
+    <div class="controls">
+      <fieldset>
+        <legend>Text color</legend>
+        <label for="text-picker">Color picker</label>
+        <input id="text-picker" type="color" value="#777777">
+        <label for="text-hex">Hex code</label>
+        <input id="text-hex" type="text" value="#777777"
+          spellcheck="false" autocomplete="off"
+          aria-describedby="hex-help">
+      </fieldset>
+
+      <fieldset>
+        <legend>Background color</legend>
+        <label for="background-picker">Color picker</label>
+        <input id="background-picker" type="color" value="#ffffff">
+        <label for="background-hex">Hex code</label>
+        <input id="background-hex" type="text" value="#FFFFFF"
+          spellcheck="false" autocomplete="off"
+          aria-describedby="hex-help">
+      </fieldset>
+    </div>
+
+    <p id="hex-help">Use six hexadecimal digits, for example <code>#1A73E8</code>.</p>
+
+    <section class="card">
+      <h2>Live preview</h2>
+      <div id="preview">
+        <p class="large-sample">Large text sample</p>
+        <p>This is how normal text looks with your chosen colors.</p>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="results-title">
+      <h2 id="results-title">WCAG AA results</h2>
+      <div id="results" role="status" aria-atomic="true">
+        <p>Contrast ratio: <strong id="ratio">—</strong></p>
+        <p>Normal text (minimum 4.5:1): <strong id="normal-result">—</strong></p>
+        <p>Large text (minimum 3:1): <strong id="large-result">—</strong></p>
+        <p id="error" hidden></p>
+      </div>
+    </section>
+
+    <footer>
+      <p>This tool checks contrast between two solid colors. It does not audit a full website.</p>
+    </footer>
+  </main>
+</body>
+</html>
