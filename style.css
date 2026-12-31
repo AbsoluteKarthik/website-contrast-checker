@@ -1,0 +1,95 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f1f5f9;
+  color: #172033;
+  font: 1rem/1.6 system-ui, sans-serif;
+}
+
+main {
+  width: min(100% - 2rem, 48rem);
+  margin: 2rem auto;
+}
+
+h1, h2 {
+  line-height: 1.2;
+  margin: 0 0 0.75rem;
+}
+
+.controls {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 1rem;
+}
+
+fieldset, .card {
+  min-width: 0;
+  background: #fff;
+  border: 1px solid #94a3b8;
+  border-radius: 0.75rem;
+  padding: 1rem;
+}
+
+legend {
+  font-weight: 700;
+}
+
+label {
+  display: block;
+  margin-top: 0.4rem;
+}
+
+input {
+  font: inherit;
+  border: 1px solid #64748b;
+  border-radius: 0.35rem;
+}
+
+input[type="color"] {
+  width: 4rem;
+  height: 2.75rem;
+  background: #fff;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 0.4rem 0.6rem;
+}
+
+input:focus-visible {
+  outline: 3px solid #1d4ed8;
+  outline-offset: 3px;
+}
+
+.card {
+  margin-top: 1rem;
+}
+
+#preview {
+  border: 1px solid #94a3b8;
+  border-radius: 0.5rem;
+  padding: 1rem;
+}
+
+#preview p {
+  margin: 0.4rem 0;
+}
+
+.large-sample {
+  font-size: 24px;
+}
+
+.pass {
+  color: #166534;
+}
+
+.fail, #error {
+  color: #9f1239;
+}
+
+footer {
+  margin-top: 1.5rem;
+}
